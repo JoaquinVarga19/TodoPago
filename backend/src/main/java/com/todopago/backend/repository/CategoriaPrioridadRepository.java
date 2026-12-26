@@ -2,12 +2,12 @@ package com.todopago.backend.repository;
 
 import com.todopago.backend.model.CategoriaPrioridad;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.stereotype.Repository;
+//import org.springframework.stereotype.Repository;
 
 import java.util.List;
 import java.util.Optional;
 
-@Repository
+//@Repository
 public interface CategoriaPrioridadRepository extends JpaRepository<CategoriaPrioridad, Long> {
 
     /*
